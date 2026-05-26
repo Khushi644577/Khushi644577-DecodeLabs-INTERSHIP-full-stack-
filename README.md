@@ -2,7 +2,7 @@
 
 ## Preview
 
-![Desktop View](screenshots/desktop-view.png)
+![Desktop View](screenshot/desktop-view.png)
 
 A responsive frontend website built using HTML, CSS, and JavaScript.
 
